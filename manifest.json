@@ -1,0 +1,18 @@
+{
+  "name": "Portal Agronomi — SDM, Absensi, Cuti & Arsip",
+  "short_name": "Portal Agronomi",
+  "description": "Aplikasi web internal Divisi Agronomi untuk pengelolaan SDM, absensi, cuti tahunan/khusus, arsip Drive, Doc Engine QR, Notifikasi WA, dan cetak thermal.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1E1E20",
+  "theme_color": "#1E1E20",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
